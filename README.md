@@ -230,7 +230,7 @@ The screenshot above confirms the hijacked session: the `PHPSESSID` value (`pv33
 
 Logged in as moderator, navigating to `change_password.php` revealed the feature is intentionally restricted:
 
-![Change Password page blocked for moderator](screenshot-change-password-blocked.png)
+![Change Password page blocked for moderator](screenshots/Screenshot%202026-11-30%20151020.png)
 
 > "This feature is under development and works only if you are logged in as an admin."
 
@@ -240,7 +240,7 @@ This ruled out directly changing the password as moderator, but pointed toward n
 
 As moderator, a **chat application** was accessible (`login.worldwap.thm:8081/chat.php`), including a conversation with an **"Admin Bot"** contact. This bot represents the admin user and is the delivery mechanism for reaching their authenticated browser session.
 
-![Chat interface with Admin Bot, showing payload messages](screenshot-chat-admin-bot.png)
+![Chat interface with Admin Bot, showing payload messages](screenshots/Screenshot%202026-11-30%20150714.png)
 
 Testing revealed the chat **auto-converts plain URLs into clickable links** — visible in the screenshot, where the second message (an identical payload with a leading `http://` made parseable as a URL) was automatically turned into a hyperlink by the chat's rendering, while the first attempt was not. This auto-linkification behavior had to be accounted for when crafting a payload that would actually execute as code in the admin bot's context, rather than just render as inert text or an inert link.
 
@@ -279,7 +279,7 @@ Password: tryhackme
 
 ...succeeded, confirming full admin access.
 
-![Admin dashboard showing the captured flag](screenshot-admin-flag.png)
+![Admin dashboard showing the captured flag](screenshots/Screenshot%202026-11-30%20151020.png)
 
 ---
 
@@ -326,4 +326,4 @@ This room's full compromise chain was enabled by a small number of distinct misc
 
 ---
 
-*Writeup by [Your Name/Handle] — completed as part of TryHackMe's "What's Your Name?" room.*
+*Writeup by [Abdalaziz Altrkawi] — completed as part of TryHackMe's "What's Your Name?" room.*
