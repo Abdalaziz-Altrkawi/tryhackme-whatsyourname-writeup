@@ -218,7 +218,7 @@ The stolen `PHPSESSID` value was injected into the attacker's own browser by edi
 
 > **Note:** The initial `<script>` payload worked for cookie theft via the registration moderation review, but later had to be adapted (see Section 5) when a different field/filter blocked plain `<script>` tags — an `<img src=x onerror=...>` payload was used instead to bypass that filtering.
 
-![Moderator session confirmed via DevTools cookie injection](screenshot-moderator-cookie.png)
+![Moderator session confirmed via DevTools cookie injection](screenshots/Screenshot%202026-11-30%20145407.png)
 
 The screenshot above confirms the hijacked session: the `PHPSESSID` value (`pv33v6dubn7omtb8kfv6jtol5k`) matches the one captured by the listener, and DevTools shows `HttpOnly: false`, `Secure: false`, `SameSite: None` on the cookie — exactly the misconfiguration that made this theft possible.
 
