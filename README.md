@@ -230,7 +230,7 @@ The screenshot above confirms the hijacked session: the `PHPSESSID` value (`pv33
 
 Logged in as moderator, navigating to `change_password.php` revealed the feature is intentionally restricted:
 
-![Change Password page blocked for moderator](screenshots/Screenshot%202026-11-30%20151020.png)
+![Change Password page blocked for moderator](screenshots/Screenshot%202026-11-30%20150143.png)
 
 > "This feature is under development and works only if you are logged in as an admin."
 
